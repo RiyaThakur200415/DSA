@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/RiyaThakur200415/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/RiyaThakur200415/DSA/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/RiyaThakur200415/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/RiyaThakur200415/DSA/tree/master/0079-word-search) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RiyaThakur200415/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/RiyaThakur200415/DSA/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/RiyaThakur200415/DSA/tree/master/0090-subsets-ii) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/RiyaThakur200415/DSA/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/RiyaThakur200415/DSA/tree/master/0059-spiral-matrix-ii) |
 | [0074-search-a-2d-matrix](https://github.com/RiyaThakur200415/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/RiyaThakur200415/DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/RiyaThakur200415/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RiyaThakur200415/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/RiyaThakur200415/DSA/tree/master/0304-range-sum-query-2d-immutable) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/RiyaThakur200415/DSA/tree/master/0022-generate-parentheses) |
 | [0038-count-and-say](https://github.com/RiyaThakur200415/DSA/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/RiyaThakur200415/DSA/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/RiyaThakur200415/DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/RiyaThakur200415/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/RiyaThakur200415/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/RiyaThakur200415/DSA/tree/master/0205-isomorphic-strings) |
@@ -430,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/RiyaThakur200415/DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/RiyaThakur200415/DSA/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/RiyaThakur200415/DSA/tree/master/0785-is-graph-bipartite) |
 | [0841-keys-and-rooms](https://github.com/RiyaThakur200415/DSA/tree/master/0841-keys-and-rooms) |
@@ -544,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/RiyaThakur200415/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/RiyaThakur200415/DSA/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/RiyaThakur200415/DSA/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/RiyaThakur200415/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/RiyaThakur200415/DSA/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/RiyaThakur200415/DSA/tree/master/0216-combination-sum-iii) |
 ## Enumeration
