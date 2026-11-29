@@ -304,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/RiyaThakur200415/DSA/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/RiyaThakur200415/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/RiyaThakur200415/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0131-palindrome-partitioning](https://github.com/RiyaThakur200415/DSA/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/RiyaThakur200415/DSA/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/RiyaThakur200415/DSA/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/RiyaThakur200415/DSA/tree/master/0435-non-overlapping-intervals) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/RiyaThakur200415/DSA/tree/master/0049-group-anagrams) |
 | [0079-word-search](https://github.com/RiyaThakur200415/DSA/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/RiyaThakur200415/DSA/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/RiyaThakur200415/DSA/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/RiyaThakur200415/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/RiyaThakur200415/DSA/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/RiyaThakur200415/DSA/tree/master/0344-reverse-string) |
@@ -550,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/RiyaThakur200415/DSA/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/RiyaThakur200415/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/RiyaThakur200415/DSA/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/RiyaThakur200415/DSA/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/RiyaThakur200415/DSA/tree/master/0216-combination-sum-iii) |
 ## Enumeration
 |  |
