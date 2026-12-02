@@ -1,4 +1,3 @@
-
 class Solution 
 {
     public int[] nextGreaterElement(int[] arr1, int[] arr2) 
