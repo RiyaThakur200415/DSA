@@ -1,43 +1,35 @@
 class Solution 
 {
-    public int[] nextGreaterElement(int[] arr1, int[] arr2) 
+    public int[] nextGreaterElement(int[] nums1, int[] nums2) 
     {
-        HashMap<Integer, Integer> map = new HashMap<>();
-
         Stack<Integer> st = new Stack<>();
-
-        // Process arr2 from right to left
-        for(int i = arr2.length - 1; i >= 0; i--)
+        HashMap<Integer , Integer> hm = new HashMap<>();
+        
+        //Backwards iteration
+        for(int i = nums2.length - 1 ; i >= 0 ; i--)
         {
-            int curr = arr2[i];
-
-            // Remove smaller and equal elements
-            while(!st.isEmpty() && st.peek() <= curr)
+            int val = nums2[i];
+            while(!st.isEmpty() && val >= st.peek())
             {
                 st.pop();
             }
 
-            // Store next greater element
             if(!st.isEmpty())
             {
-                map.put(curr, st.peek());
+                hm.put(val , st.peek());
             }
             else
             {
-                map.put(curr, -1);
+                hm.put(val , -1);
             }
-
-            st.push(curr);
+            st.push(val);
         }
 
-        // Build result for arr1
-        int res[] = new int[arr1.length];
-
-        for(int i = 0; i < arr1.length; i++)
+        int res[] = new int[nums1.length];
+        for(int i = 0 ; i < res.length ; i++)
         {
-            res[i] = map.get(arr1[i]);
+            res[i] = hm.get(nums1[i]);
         }
-
         return res;
     }
 }
