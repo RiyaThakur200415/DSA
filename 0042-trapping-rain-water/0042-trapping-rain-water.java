@@ -13,25 +13,25 @@ class Solution
         {
             if(height[l] <= height[r])
             {
-                if(height[l] >= lmax)
+                if(height[l] > lmax)
                 {
                     lmax = height[l];
                 }
                 else
                 {
-                    water += (lmax - height[l]);
+                    water += lmax - height[l];
                 }
                 l++;
             }
             else
             {
-                if(height[r] >= rmax)
+                if(rmax < height[r])
                 {
                     rmax = height[r];
                 }
                 else
                 {
-                    water += (rmax - height[r]);
+                    water += rmax - height[r];
                 }
                 r--;
             }
