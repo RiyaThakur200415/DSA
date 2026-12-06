@@ -3,9 +3,8 @@ class Solution
     public String removeKdigits(String num, int k) 
     {
         int n = num.length();
+        if(n == k) return "0"; //Base Case
         Stack<Character> st = new Stack<>();
-
-        if(k == n) return "0";   //Base Case
 
         for(int i = 0 ; i < n ; i++)
         {
@@ -18,7 +17,7 @@ class Solution
             st.push(ch);
         }
 
-        while(!st.isEmpty() && k > 0)
+        while(k > 0 && !st.isEmpty())
         {
             st.pop();
             k--;
@@ -28,25 +27,22 @@ class Solution
 
         while(!st.isEmpty())
         {
-            char val = st.pop();
-            res.append(val);
+            res.append(st.pop());
         }
 
         res.reverse();
 
-        int size = res.length();
-
         int idx = 0;
-        while(idx < size && res.charAt(idx) == '0')
+
+        while(idx < res.length() && res.charAt(idx) == '0')
         {
             idx++;
         }
 
-        if(idx == size)
+        if(idx == res.length())
         {
             return "0";
         }
-
-        return res.substring(idx).toString();   
+        return res.substring(idx).toString();
     }
 }
